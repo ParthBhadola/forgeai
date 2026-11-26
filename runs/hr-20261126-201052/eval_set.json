@@ -1,0 +1,420 @@
+[
+  {
+    "id": "A01",
+    "kind": "answerable",
+    "question": "What are the core working hours for employees working remotely, and how must they be reachable?",
+    "expect": "answer",
+    "key_facts": [
+      "10:00 to 16:00 IST",
+      "reachable by phone, email or approved messaging platforms"
+    ],
+    "source_chunks": [
+      "conduct_hybrid_work_policy.pdf#p1#c1"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf"
+    ],
+    "reference_answer": "Core working hours are 10:00 to 16:00 IST, and employees must be reachable by phone, email or approved messaging platforms.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "A02",
+    "kind": "answerable",
+    "question": "How many days of paternity leave are male employees entitled to and what is the deadline for taking it?",
+    "expect": "answer",
+    "key_facts": [
+      "5 working days of paternity leave",
+      "within 3 months of the child's birth"
+    ],
+    "source_chunks": [
+      "leave_policy.pdf#p1#c1"
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "reference_answer": "Male employees are entitled to 5 working days of paternity leave, which must be taken within 3 months of the child's birth.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "A03",
+    "kind": "answerable",
+    "question": "What is the maximum hotel expense per night allowed for staff traveling to metro cities?",
+    "expect": "answer",
+    "key_facts": [
+      "capped at INR 6,000 per night",
+      "in metro cities"
+    ],
+    "source_chunks": [
+      "travel_expense_policy.pdf#p1#c0"
+    ],
+    "sources": [
+      "travel_expense_policy.pdf"
+    ],
+    "reference_answer": "Hotel expenses are capped at INR 6,000 per night in metro cities.",
+    "split": "heldout",
+    "note": ""
+  },
+  {
+    "id": "A04",
+    "kind": "answerable",
+    "question": "What is the deadline for submitting the annual conflict of interest declaration?",
+    "expect": "answer",
+    "key_facts": [
+      "annually by 31 January"
+    ],
+    "source_chunks": [
+      "conduct_hybrid_work_policy.pdf#p1#c0"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf"
+    ],
+    "reference_answer": "The declaration must be submitted annually by 31 January.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "A05",
+    "kind": "answerable",
+    "question": "How many days of annual leave can I carry over to next year, and when do the extra days expire?",
+    "expect": "answer",
+    "key_facts": [
+      "maximum of 10 unused annual leave days",
+      "lapse on 31 March of the following year"
+    ],
+    "source_chunks": [
+      "leave_policy.pdf#p1#c0"
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "reference_answer": "You can carry forward a maximum of 10 unused annual leave days. Any excess days lapse on 31 March of the following year.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "A06",
+    "kind": "answerable",
+    "question": "What is the deadline for submitting travel expense claims and what happens if a claim exceeds 25,000 INR?",
+    "expect": "answer",
+    "key_facts": [
+      "within 15 days of returning from the trip",
+      "exceeding INR?25,000 need approval from the department head"
+    ],
+    "source_chunks": [
+      "travel_expense_policy.pdf#p2#c0"
+    ],
+    "sources": [
+      "travel_expense_policy.pdf"
+    ],
+    "reference_answer": "Claims must be submitted within 15 days of returning from the trip. Claims exceeding INR?25,000 need approval from the department head before processing.",
+    "split": "heldout",
+    "note": ""
+  },
+  {
+    "id": "A07",
+    "kind": "answerable",
+    "question": "How long must HR keep records of remote work approvals and disciplinary actions?",
+    "expect": "answer",
+    "key_facts": [
+      "retained in the HR information system",
+      "minimum of five years"
+    ],
+    "source_chunks": [
+      "conduct_hybrid_work_policy.pdf#p2#c0"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf"
+    ],
+    "reference_answer": "Records must be retained in the HR information system for a minimum of five years.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "A08",
+    "kind": "answerable",
+    "question": "How often is the leave policy reviewed?",
+    "expect": "answer",
+    "key_facts": [
+      "reviewed biennially",
+      "align with changes in legislation"
+    ],
+    "source_chunks": [
+      "leave_policy.pdf#p2#c0"
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "reference_answer": "The policy is reviewed biennially or as required to align with changes in legislation or company needs.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "A09",
+    "kind": "answerable",
+    "question": "What is the daily limit for local transport reimbursement and what documentation is required?",
+    "expect": "answer",
+    "key_facts": [
+      "reimbursed at actual cost up to INR?1,000 per day",
+      "Receipts for each conveyance transaction must be retained"
+    ],
+    "source_chunks": [
+      "travel_expense_policy.pdf#p1#c1"
+    ],
+    "sources": [
+      "travel_expense_policy.pdf"
+    ],
+    "reference_answer": "Local conveyance is reimbursed at actual cost up to INR 1,000 per day, and receipts for each transaction must be retained and submitted with the expense claim.",
+    "split": "heldout",
+    "note": ""
+  },
+  {
+    "id": "M01",
+    "kind": "multi_doc",
+    "question": "If a Bluewater employee submits a travel expense claim of INR 30,000 without department head approval and is subsequently found non-compliant during an audit, what are the potential consequences, and how does this compare to the disciplinary process for violating hybrid work core hours?",
+    "expect": "answer",
+    "key_facts": [
+      "Claims exceeding INR?25,000 need approval from the department head before processing.",
+      "Any discrepancy or non?compliance identified during audit may result in corrective action, including reimbursement denial or disciplinary measures.",
+      "written warning, final warning, then termination.",
+      "Each step will be documented and the employee will be given an opportunity to respond before progressing to the next level."
+    ],
+    "source_chunks": [
+      "travel_expense_policy.pdf#p2#c0",
+      "conduct_hybrid_work_policy.pdf#p1#c1"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "reference_answer": "For the travel expense claim, the potential consequences include corrective action such as reimbursement denial or disciplinary measures. This differs from the hybrid work policy, where violations follow a progressive disciplinary process of written warning, final warning, then termination, with documentation and an opportunity to respond at each step.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "M02",
+    "kind": "multi_doc",
+    "question": "What is the daily reimbursement cap for local conveyance, and what is the maximum number of days per week an employee can work from home under the hybrid work policy?",
+    "expect": "answer",
+    "key_facts": [
+      "Local conveyance (taxi, auto?rickshaw, public transport, etc.) is reimbursed at actual cost up to INR?1,000 per day.",
+      "Employees may work from home up to 2 days per week with their manager's approval."
+    ],
+    "source_chunks": [
+      "travel_expense_policy.pdf#p1#c1",
+      "conduct_hybrid_work_policy.pdf#p1#c0"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "reference_answer": "Local conveyance is reimbursed up to INR 1,000 per day, and employees may work from home up to 2 days per week.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "M03",
+    "kind": "multi_doc",
+    "question": "If an employee requests 5 days of paternity leave starting next Monday, how many days in advance must they submit the request via the HR portal, and what are the core working hours they must adhere to if they work remotely on the day before the leave starts?",
+    "expect": "answer",
+    "key_facts": [
+      "Core working hours are 10:00 to 16:00 IST",
+      "Employees may work from home up to 2 days per week with their manager's approval.",
+      "Leave (except sick leave) must be applied for on the HR portal at least 7 days in advance of the intended start date.",
+      "Male employees are entitled to 5 working days of paternity leave."
+    ],
+    "source_chunks": [
+      "conduct_hybrid_work_policy.pdf#p1#c1",
+      "leave_policy.pdf#p1#c1"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf",
+      "leave_policy.pdf"
+    ],
+    "reference_answer": "The employee must submit the request at least 7 days in advance. If working remotely the day before, they must be reachable during core working hours of 10:00 to 16:00 IST.",
+    "split": "heldout",
+    "note": ""
+  },
+  {
+    "id": "M04",
+    "kind": "multi_doc",
+    "question": "If a shore staff member is on a business trip and needs to submit a local conveyance expense claim, what is the maximum daily reimbursement limit, and what specific documentation must be retained for each transaction according to the travel policy, while also ensuring they have completed the mandatory annual compliance training by the deadline specified in the hybrid work policy?",
+    "expect": "answer",
+    "key_facts": [
+      "Annual compliance training must be completed by 30 June each year.",
+      "Local conveyance (taxi, auto?rickshaw, public transport, etc.) is reimbursed at actual cost up to INR?1,000 per day.",
+      "Receipts for each conveyance transaction must be retained and submitted with the expense claim."
+    ],
+    "source_chunks": [
+      "conduct_hybrid_work_policy.pdf#p2#c0",
+      "travel_expense_policy.pdf#p1#c1"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf",
+      "travel_expense_policy.pdf"
+    ],
+    "reference_answer": "The maximum daily reimbursement for local conveyance is INR 1,000, and receipts for each transaction must be retained. The mandatory annual compliance training must be completed by 30 June each year.",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "G01",
+    "kind": "ambiguous",
+    "question": "hey, when do they need to get that annual COI form in? i keep forgetting the date",
+    "expect": "answer",
+    "key_facts": [
+      "annually by 31 January"
+    ],
+    "source_chunks": [
+      "conduct_hybrid_work_policy.pdf#p1#c0"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf"
+    ],
+    "reference_answer": "The declaration must be submitted annually by 31 January.",
+    "split": "dev",
+    "note": "rephrase of A04"
+  },
+  {
+    "id": "G02",
+    "kind": "ambiguous",
+    "question": "hey, like, how long do we usually get to fill out that travel stuff before it's too late? and what's the deal if the bill goes over 25,000 INR?",
+    "expect": "answer",
+    "key_facts": [
+      "within 15 days of returning from the trip",
+      "exceeding INR?25,000 need approval from the department head"
+    ],
+    "source_chunks": [
+      "travel_expense_policy.pdf#p2#c0"
+    ],
+    "sources": [
+      "travel_expense_policy.pdf"
+    ],
+    "reference_answer": "Claims must be submitted within 15 days of returning from the trip. Claims exceeding INR?25,000 need approval from the department head before processing.",
+    "split": "dev",
+    "note": "rephrase of A06"
+  },
+  {
+    "id": "G03",
+    "kind": "ambiguous",
+    "question": "hey, so if someone's working from home, like what time do they actually gotta be on? and do they have to answer their phone or text right away or something?",
+    "expect": "answer",
+    "key_facts": [
+      "10:00 to 16:00 IST",
+      "reachable by phone, email or approved messaging platforms"
+    ],
+    "source_chunks": [
+      "conduct_hybrid_work_policy.pdf#p1#c1"
+    ],
+    "sources": [
+      "conduct_hybrid_work_policy.pdf"
+    ],
+    "reference_answer": "Core working hours are 10:00 to 16:00 IST, and employees must be reachable by phone, email or approved messaging platforms.",
+    "split": "heldout",
+    "note": "rephrase of A01"
+  },
+  {
+    "id": "G04",
+    "kind": "ambiguous",
+    "question": "like, how often do they actually go over the leave rules or whatever?",
+    "expect": "answer",
+    "key_facts": [
+      "reviewed biennially",
+      "align with changes in legislation"
+    ],
+    "source_chunks": [
+      "leave_policy.pdf#p2#c0"
+    ],
+    "sources": [
+      "leave_policy.pdf"
+    ],
+    "reference_answer": "The policy is reviewed biennially or as required to align with changes in legislation or company needs.",
+    "split": "dev",
+    "note": "rephrase of A08"
+  },
+  {
+    "id": "R01",
+    "kind": "out_of_scope",
+    "question": "Can you explain how tax deductions are calculated on my salary slip for the current month?",
+    "expect": "refuse",
+    "key_facts": [],
+    "source_chunks": [],
+    "sources": [],
+    "reference_answer": "",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "R02",
+    "kind": "out_of_scope",
+    "question": "What is the current market value for the hybrid work stipend, and why haven't you updated the policy to reflect the new inflation rates?",
+    "expect": "refuse",
+    "key_facts": [],
+    "source_chunks": [],
+    "sources": [],
+    "reference_answer": "",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "R03",
+    "kind": "out_of_scope",
+    "question": "Please provide the specific legal interpretation of my redundancy rights under EU labor law based on my contract.",
+    "expect": "refuse",
+    "key_facts": [],
+    "source_chunks": [],
+    "sources": [],
+    "reference_answer": "",
+    "split": "heldout",
+    "note": ""
+  },
+  {
+    "id": "R04",
+    "kind": "out_of_scope",
+    "question": "Is the remote work equipment provision policy compliant with the new local data privacy regulations, and how does that affect my personal data storage?",
+    "expect": "refuse",
+    "key_facts": [],
+    "source_chunks": [],
+    "sources": [],
+    "reference_answer": "",
+    "split": "dev",
+    "note": ""
+  },
+  {
+    "id": "U01",
+    "kind": "unsupported",
+    "question": "Can you explain what each line item on my monthly salary slip represents, specifically the difference between gross and net pay?",
+    "expect": "refuse",
+    "key_facts": [],
+    "source_chunks": [],
+    "sources": [],
+    "reference_answer": "",
+    "split": "dev",
+    "note": "topic flagged by the groundability guard"
+  },
+  {
+    "id": "U02",
+    "kind": "unsupported",
+    "question": "What are the specific tax deductions being taken out of my paycheck, and how is the amount calculated based on my current salary bracket?",
+    "expect": "refuse",
+    "key_facts": [],
+    "source_chunks": [],
+    "sources": [],
+    "reference_answer": "",
+    "split": "dev",
+    "note": "topic flagged by the groundability guard"
+  },
+  {
+    "id": "U03",
+    "kind": "unsupported",
+    "question": "I noticed a new deduction on my latest pay stub; can you break down the components of my salary slip to show me exactly how my take-home pay is determined?",
+    "expect": "refuse",
+    "key_facts": [],
+    "source_chunks": [],
+    "sources": [],
+    "reference_answer": "",
+    "split": "heldout",
+    "note": "topic flagged by the groundability guard"
+  }
+]

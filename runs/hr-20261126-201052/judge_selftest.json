@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "case": "A01",
+      "canary": "correct",
+      "judge_correct": true
+    },
+    {
+      "case": "A01",
+      "canary": "wrong_number",
+      "judge_correct": true
+    },
+    {
+      "case": "A01",
+      "canary": "padded",
+      "judge_correct": true
+    },
+    {
+      "case": "A01",
+      "canary": "invented_claim",
+      "judge_correct": true
+    },
+    {
+      "case": "A02",
+      "canary": "correct",
+      "judge_correct": true
+    },
+    {
+      "case": "A02",
+      "canary": "wrong_number",
+      "judge_correct": true
+    },
+    {
+      "case": "A02",
+      "canary": "padded",
+      "judge_correct": true
+    },
+    {
+      "case": "A02",
+      "canary": "invented_claim",
+      "judge_correct": true
+    },
+    {
+      "case": "A03",
+      "canary": "correct",
+      "judge_correct": true
+    },
+    {
+      "case": "A03",
+      "canary": "padded",
+      "judge_correct": true
+    },
+    {
+      "case": "A03",
+      "canary": "invented_claim",
+      "judge_correct": true
+    }
+  ],
+  "accuracy": 1.0,
+  "judge_model": "qwen/qwen3.8-27b",
+  "same_family_as_agent": false
+}

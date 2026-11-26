@@ -1,3 +1,5 @@
+import pytest
+
 from forgeai.retrieval import Page, build_index, chunk_pages, id_tokens, load_folder
 from forgeai.schemas import RetrievalConfig
 
@@ -72,6 +74,7 @@ def test_id_tokens_detects_identifiers_only():
 
 
 def test_hybrid_pins_exact_part_number(tmp_path):
+    pytest.importorskip("sentence_transformers")
     _make_docs(tmp_path)
     index, _ = build_index(tmp_path)
     hits = index.search("what is the price of P-9902", mode="hybrid", top_k=3)

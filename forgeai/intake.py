@@ -16,7 +16,7 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Callable
 
-from forgeai.llm import LLMError, complete_json
+from forgeai.llm import FACTORY_MODEL, LLMError, complete_json
 from forgeai.retrieval import DocInfo, Page, load_folder
 from forgeai.schemas import (QA, ClarifyingQuestions, DocSummary, Requirements,
                              RequirementsDraft)
@@ -61,7 +61,7 @@ def summarize_docs(pages: list[Page], inventory: list[DocInfo]) -> list[DocSumma
                              pages=info.pages, words=info.words,
                              digest=digest(by_source[info.source]))
         try:
-            s = complete_json(prompt, DocSummary)
+            s = complete_json(prompt, DocSummary, model=FACTORY_MODEL)
         except LLMError as exc:
             s = DocSummary(source=info.source, title=info.source, kind="other",
                            summary=f"(automatic summary failed: {exc})", topics=["unknown"])
@@ -91,7 +91,8 @@ def interview(brief: str, summaries: list[DocSummary], inventory: list[DocInfo],
                          documents=_documents_text(summaries),
                          problems=_problems_text(inventory))
     try:
-        questions = complete_json(prompt, ClarifyingQuestions).questions[:MAX_QUESTIONS]
+        questions = complete_json(prompt, ClarifyingQuestions,
+                                  model=FACTORY_MODEL).questions[:MAX_QUESTIONS]
     except LLMError:
         return []  # no questions is a valid degraded outcome
     qas = []
@@ -132,7 +133,7 @@ def draft_requirements(brief: str, summaries: list[DocSummary], qas: list[QA],
     prompt = load_prompt("intake_requirements.md", brief=brief, clarifications=clar,
                          documents=_documents_text(summaries),
                          problems=_problems_text(inventory))
-    draft = complete_json(prompt, RequirementsDraft)  # no requirements = cannot continue: let it raise
+    draft = complete_json(prompt, RequirementsDraft, model=FACTORY_MODEL)  # no requirements = cannot continue: let it raise
     return finalize(draft, summaries, qas, inventory)
 
 

@@ -1,0 +1,593 @@
+{
+  "agent_name": "HR Policy Assistant",
+  "purpose": "Provide concise, polite answers to HR policy questions for Bluewater Ship Management shore staff, citing the relevant policy and including a disclaimer that no legal advice is given.",
+  "audience": "Bluewater Ship Management shore staff",
+  "tone": "Polite, concise",
+  "scope": "Answers are limited to the policies provided (conduct_hybrid_work_policy.pdf, leave_policy.pdf, travel_expense_policy.pdf). The assistant will not provide legal advice, will not auto‑refresh documents, and will direct any out‑of‑scope queries to HR.",
+  "must_answer": [
+    {
+      "name": "annual leave entitlement",
+      "description": "Questions about how many days of annual leave employees are entitled to.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "annual leave accrual",
+      "description": "How annual leave accrues over time.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "annual leave carry‑forward",
+      "description": "Limits and rules for carrying forward unused annual leave.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "sick leave entitlement",
+      "description": "Entitlement and usage of sick leave.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "sick leave medical certificate",
+      "description": "Requirements for medical certificates when taking sick leave.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "maternity leave entitlement",
+      "description": "Entitlement and procedures for maternity leave.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "paternity leave entitlement",
+      "description": "Entitlement and procedures for paternity leave.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "leave application process",
+      "description": "Steps to apply for any type of leave.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "leave approval timeline",
+      "description": "How long it takes for leave to be approved.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "leave record keeping",
+      "description": "How leave balances and records are maintained.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "leave disciplinary policy",
+      "description": "Consequences for unauthorized leave.",
+      "likely_sources": [
+        "leave_policy.pdf"
+      ]
+    },
+    {
+      "name": "hybrid work eligibility",
+      "description": "Who is eligible for hybrid work arrangements.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "core working hours",
+      "description": "Required hours employees must be available during hybrid work.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "remote work communication",
+      "description": "Communication expectations while working remotely.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "equipment provision",
+      "description": "Equipment provided for remote work and how to request it.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "performance monitoring",
+      "description": "How performance is monitored for hybrid workers.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "professional conduct",
+      "description": "Expected professional behavior and conduct policies.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "confidentiality",
+      "description": "Handling of confidential information.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "gift declaration",
+      "description": "Policy on accepting gifts.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "conflict of interest",
+      "description": "Managing conflicts of interest.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "harassment reporting",
+      "description": "Procedures for reporting harassment.",
+      "likely_sources": [
+        "conduct_hybrid_work_policy.pdf"
+      ]
+    },
+    {
+      "name": "travel expense claims",
+      "description": "How to submit and what is reimbursable in travel expenses.",
+      "likely_sources": [
+        "travel_expense_policy.pdf"
+      ]
+    }
+  ],
+  "must_refuse": [
+    "tax deductions (requested, but not covered by the provided documents)",
+    "salary slip breakdown (requested, but not covered by the provided documents)",
+    "Any request for legal advice",
+    "Requests for policy updates beyond the provided documents",
+    "Questions about policy implementation outside the scope of the provided documents",
+    "Any request for personal data or HR records not publicly available",
+    "Any request unrelated to the assistant's scope"
+  ],
+  "answer_format": "Two sentences maximum, include policy name and section title, end with a brief disclaimer that no legal advice is provided.",
+  "capabilities": {
+    "arithmetic": true,
+    "structured_lookup": true,
+    "current_date": true,
+    "live_external_data": false
+  },
+  "clarifications": [
+    {
+      "question": "If an employee asks a question that is not covered by any of the provided policies, should the assistant provide a generic response, direct them to HR, or refuse to answer?",
+      "answer": "Direct the employee to contact HR for clarification.",
+      "assumed": true
+    },
+    {
+      "question": "When providing a short answer, what is the maximum number of sentences or words you prefer?",
+      "answer": "Limit responses to 2 sentences.",
+      "assumed": true
+    },
+    {
+      "question": "Should the assistant explicitly state that it is not providing legal advice in every response, or only when the question could be interpreted as legal?",
+      "answer": "Include a brief disclaimer in every answer.",
+      "assumed": true
+    },
+    {
+      "question": "Do you want the assistant to automatically reference the policy name and section number (if available) in each answer?",
+      "answer": "Yes, include the policy name and relevant section title.",
+      "assumed": true
+    },
+    {
+      "question": "How should the assistant handle updates to the policies after deployment? Should it fetch the latest documents automatically or rely on manual updates?",
+      "answer": "Manual updates only; the assistant will not auto‑refresh documents.",
+      "assumed": true
+    }
+  ],
+  "documents": [
+    {
+      "source": "conduct_hybrid_work_policy.pdf",
+      "title": "Bluewater Ship Management Code of Conduct and Hybrid Work Policy",
+      "kind": "policy",
+      "summary": "This policy outlines the expected professional behavior, confidentiality, gifts, conflict of interest, and harassment reporting procedures for all staff, contractors, and temporary employees. It also defines the hybrid work arrangement, including eligibility, core working hours, remote work requirements, equipment provision, performance monitoring, and annual compliance training. The document specifies record‑keeping, audit procedures, and annual review responsibilities.",
+      "topics": [
+        "professional conduct",
+        "confidentiality",
+        "gift declaration",
+        "conflict of interest",
+        "harassment reporting",
+        "disciplinary process",
+        "hybrid work eligibility",
+        "core working hours",
+        "remote work communication",
+        "equipment provision",
+        "performance monitoring",
+        "compliance training",
+        "record keeping",
+        "policy review"
+      ]
+    },
+    {
+      "source": "leave_policy.pdf",
+      "title": "Bluewater Ship Management Leave Policy",
+      "kind": "policy",
+      "summary": "This document outlines the entitlements, accrual rates, application procedures, and approval timelines for annual, sick, maternity, and paternity leave for Bluewater Ship Management staff. It also specifies carry‑forward limits, medical certificate requirements, and disciplinary consequences for unauthorized leave. The policy provides guidance on how to apply for leave and where to find leave balances.",
+      "topics": [
+        "annual leave entitlement",
+        "annual leave accrual",
+        "annual leave carry‑forward",
+        "sick leave entitlement",
+        "sick leave medical certificate",
+        "maternity leave entitlement",
+        "paternity leave entitlement",
+        "leave application process",
+        "leave approval timeline",
+        "leave record keeping",
+        "leave disciplinary policy"
+      ]
+    },
+    {
+      "source": "travel_expense_policy.pdf",
+      "title": "travel_expense_policy.pdf",
+      "kind": "other",
+      "summary": "(automatic summary failed: BadRequestError: Error code: 400 - {'error': {'message': \"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}})",
+      "topics": [
+        "unknown"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "source": "conduct_hybrid_work_policy.pdf",
+      "kind": "pdf",
+      "pages": 2,
+      "words": 623,
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "source": "leave_policy.pdf",
+      "kind": "pdf",
+      "pages": 2,
+      "words": 496,
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "source": "travel_expense_policy.pdf",
+      "kind": "pdf",
+      "pages": 2,
+      "words": 537,
+      "status": "ok",
+      "note": ""
+    }
+  ],
+  "groundability": [
+    {
+      "topic": "annual leave entitlement",
+      "status": "supported",
+      "similarity": 0.745,
+      "evidence": "Permanent shore employees are entitled to 24 days of paid annual leave per calendar year.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state the number of annual leave days for permanent employees and provide specific rules for probationary staff, which directly answers questions about entitlement."
+    },
+    {
+      "topic": "annual leave accrual",
+      "status": "supported",
+      "similarity": 0.708,
+      "evidence": "Annual leave accrues at 2 days per completed month of service.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state the accrual rate (2 days per completed month) and the start date (first day of employment), which fully answers how annual leave accrues over time."
+    },
+    {
+      "topic": "annual leave carry‑forward",
+      "status": "supported",
+      "similarity": 0.709,
+      "evidence": "A maximum of 10 unused annual leave days can be carried forward to the next calendar year.",
+      "evidence_verified": true,
+      "sources": [
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state the limit of 10 days for carry-forward and the lapse date of 31 March, which covers the core rules for this topic."
+    },
+    {
+      "topic": "sick leave entitlement",
+      "status": "supported",
+      "similarity": 0.69,
+      "evidence": "All employees receive 12 days of paid sick leave per year.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state the entitlement of 12 days, the non-carry-forward rule, and the requirement for a medical certificate for absences exceeding two days, covering the key aspects of sick leave entitlement and usage."
+    },
+    {
+      "topic": "sick leave medical certificate",
+      "status": "partial",
+      "similarity": 0.652,
+      "evidence": "If sick leave extends for more than 2 consecutive days, the employee must submit a medical certificate issued by a registered doctor.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts specify the duration threshold and the issuer requirement for the certificate, but do not detail other potential requirements such as submission deadlines, specific content, or format."
+    },
+    {
+      "topic": "maternity leave entitlement",
+      "status": "partial",
+      "similarity": 0.66,
+      "evidence": "Female employees are entitled to 26 weeks of paid maternity leave.",
+      "evidence_verified": true,
+      "sources": [
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts specify the duration of maternity leave and the general application process, but they do not detail specific eligibility criteria, such as minimum tenure or pregnancy confirmation requirements, which are typically part of entitlement procedures."
+    },
+    {
+      "topic": "paternity leave entitlement",
+      "status": "supported",
+      "similarity": 0.706,
+      "evidence": "Male employees are entitled to 5 working days of paternity leave.",
+      "evidence_verified": true,
+      "sources": [
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state the entitlement (5 working days), the time limit (within 3 months of birth), and the application procedure (HR portal, 7 days advance notice, manager approval)."
+    },
+    {
+      "topic": "leave application process",
+      "status": "partial",
+      "similarity": 0.669,
+      "evidence": "Leave (except sick leave) must be applied for on the HR portal at least 7 days in advance of the intended start date.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts detail the application process for general leave (annual, maternity, paternity) via the HR portal but do not specify the application procedure for sick leave, which is explicitly excluded from the standard portal requirement."
+    },
+    {
+      "topic": "leave approval timeline",
+      "status": "supported",
+      "similarity": 0.749,
+      "evidence": "The employee's reporting manager is responsible for reviewing the request and must approve or reject a leave request within 3 working days of submission.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state that leave requests must be approved or rejected within 3 working days, directly answering the question about the approval timeline."
+    },
+    {
+      "topic": "leave record keeping",
+      "status": "supported",
+      "similarity": 0.753,
+      "evidence": "The HR department maintains all leave records in the HR portal and ensures compliance with this policy.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state that the HR department maintains leave records in the portal and that employees can view their accrued and used leave, which directly answers how records are maintained."
+    },
+    {
+      "topic": "leave disciplinary policy",
+      "status": "partial",
+      "similarity": 0.687,
+      "evidence": "Any leave taken without prior approval, except for emergency sick leave supported by a medical certificate, may be treated as unauthorized absence and subject to disciplinary action.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts confirm that unauthorized leave is subject to disciplinary action but do not specify the exact consequences or the specific disciplinary steps applied to this offense."
+    },
+    {
+      "topic": "hybrid work eligibility",
+      "status": "supported",
+      "similarity": 0.663,
+      "evidence": "Employees may work from home up to 2 days per week with their manager's approval.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state that eligibility for hybrid work requires manager approval and applies to employees, which directly answers who is eligible."
+    },
+    {
+      "topic": "core working hours",
+      "status": "supported",
+      "similarity": 0.773,
+      "evidence": "Core working hours are 10:00 to 16:00 IST, during which employees must be reachable by phone, email or approved messaging platforms.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly define the core working hours as 10:00 to 16:00 IST and specify the availability requirements during this period."
+    },
+    {
+      "topic": "remote work communication",
+      "status": "partial",
+      "similarity": 0.676,
+      "evidence": "Core working hours are 10:00 to 16:00 IST, during which employees must be reachable by phone, email or approved messaging platforms.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts specify core hours and required communication channels but do not define response time expectations or general communication etiquette."
+    },
+    {
+      "topic": "equipment provision",
+      "status": "partial",
+      "similarity": 0.623,
+      "evidence": "The company will provide necessary hardware for remote work, such as laptops and headsets.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts specify what equipment is provided (laptops and headsets) but do not contain information on how to request it."
+    },
+    {
+      "topic": "performance monitoring",
+      "status": "partial",
+      "similarity": 0.607,
+      "evidence": "Managers will review output and attendance on a weekly basis.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "reason": "The excerpts state that managers review output and attendance weekly, but do not specify the tools, metrics, or technical methods used for performance monitoring."
+    },
+    {
+      "topic": "professional conduct",
+      "status": "supported",
+      "similarity": 0.626,
+      "evidence": "All staff shall act with integrity, honesty and fairness in every interaction with colleagues, clients, vendors and other external parties.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts provide a detailed Code of Conduct section covering professional behavior, confidentiality, gifts, conflicts of interest, harassment, and disciplinary processes, which fully addresses the topic of expected professional behavior and conduct policies."
+    },
+    {
+      "topic": "confidentiality",
+      "status": "partial",
+      "similarity": 0.521,
+      "evidence": "Employees must protect all confidential information in accordance with the company's data?security guidelines.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts mandate the protection of confidential information and prohibit sharing client data, but they do not provide specific details on handling procedures, breach reporting, or data security standards."
+    },
+    {
+      "topic": "gift declaration",
+      "status": "supported",
+      "similarity": 0.614,
+      "evidence": "Gifts from vendors worth more than INR 2,000 must be declared to the Compliance team within 7 days.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts explicitly state the threshold for gift value, the deadline for declaration, and the recipient department, which fully covers the policy on accepting and declaring gifts."
+    },
+    {
+      "topic": "conflict of interest",
+      "status": "partial",
+      "similarity": 0.538,
+      "evidence": "Every employee submits a conflict?of?interest declaration annually by 31 January.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts provide specific details on the annual declaration deadline and reporting requirements, but do not cover the full scope of managing conflicts of interest, such as specific prohibited activities, recusal procedures, or detailed resolution processes."
+    },
+    {
+      "topic": "harassment reporting",
+      "status": "partial",
+      "similarity": 0.574,
+      "evidence": "Harassment complaints go to the Internal Committee at ic@bluewater.example.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts provide the contact point for reporting harassment but do not detail the specific procedural steps, timelines, or investigation processes required to fully answer questions about reporting procedures."
+    },
+    {
+      "topic": "salary slip breakdown",
+      "status": "unsupported",
+      "similarity": 0.557,
+      "evidence": "",
+      "evidence_verified": false,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The provided excerpts cover leave, travel expenses, and code of conduct, but contain no information regarding salary slip components or tax deductions."
+    },
+    {
+      "topic": "tax deductions",
+      "status": "unsupported",
+      "similarity": 0.56,
+      "evidence": "",
+      "evidence_verified": false,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "leave_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The provided excerpts cover travel expenses, hybrid work rules, and leave entitlements, but contain no information regarding tax deductions from employee pay."
+    },
+    {
+      "topic": "travel expense claims",
+      "status": "supported",
+      "similarity": 0.746,
+      "evidence": "All expense claims must be submitted on the expense portal within 15 days of returning from the trip.",
+      "evidence_verified": true,
+      "sources": [
+        "conduct_hybrid_work_policy.pdf",
+        "travel_expense_policy.pdf"
+      ],
+      "reason": "The excerpts provide specific details on how to submit claims (portal, deadlines, receipts) and list reimbursable items (airfare, per diem, accommodation, conveyance) as well as non-reimbursable items (alcohol)."
+    }
+  ],
+  "unsupported_topics": [
+    {
+      "name": "salary slip breakdown",
+      "description": "Explanation of salary slip components and tax deductions.",
+      "likely_sources": []
+    },
+    {
+      "name": "tax deductions",
+      "description": "Information on tax deductions from pay.",
+      "likely_sources": []
+    }
+  ]
+}

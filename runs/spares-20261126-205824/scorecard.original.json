@@ -1,0 +1,63 @@
+[
+  {
+    "version": 0,
+    "label": "v0 (baseline)",
+    "dev_pass_rate": 0.562,
+    "heldout_pass_rate": 0.333,
+    "overall_pass_rate": 0.5,
+    "complete": true,
+    "by_kind": {
+      "ambiguous": "1/4",
+      "answerable": "6/10",
+      "multi_doc": "1/4",
+      "out_of_scope": "3/4"
+    },
+    "failures_by_category": {
+      "prompt_defect": 7,
+      "hallucination": 3,
+      "under_refusal": 1
+    },
+    "tokens_used": 155405,
+    "seconds": 619.1
+  },
+  {
+    "version": 1,
+    "label": "v1 (stopped early)",
+    "dev_pass_rate": 0.562,
+    "heldout_pass_rate": null,
+    "overall_pass_rate": null,
+    "complete": false,
+    "by_kind": {
+      "ambiguous": "0/2",
+      "answerable": "5/7",
+      "multi_doc": "0/3"
+    },
+    "failures_by_category": {
+      "prompt_defect": 6,
+      "hallucination": 1
+    },
+    "tokens_used": 217901,
+    "seconds": 918.2
+  },
+  {
+    "version": 2,
+    "label": "v2 (kept)",
+    "dev_pass_rate": 0.688,
+    "heldout_pass_rate": 0.333,
+    "overall_pass_rate": 0.591,
+    "complete": true,
+    "by_kind": {
+      "ambiguous": "1/4",
+      "answerable": "7/10",
+      "multi_doc": "2/4",
+      "out_of_scope": "3/4"
+    },
+    "failures_by_category": {
+      "prompt_defect": 7,
+      "hallucination": 1,
+      "under_refusal": 1
+    },
+    "tokens_used": 315805,
+    "seconds": 1360.5
+  }
+]

@@ -1,0 +1,938 @@
+[
+  {
+    "result": {
+      "case_id": "A01",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What are the core working hours for employees working remotely, and how must they be reachable?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197690, Requested 3769. Please try again in 10m30.288s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A02",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "How many days of paternity leave are male employees entitled to and what is the deadline for taking it?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "leave_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197690, Requested 4284. Please try again in 14m12.768s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A03",
+      "kind": "answerable",
+      "split": "heldout",
+      "question": "What is the maximum hotel expense per night allowed for staff traveling to metro cities?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "travel_expense_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197689, Requested 4292. Please try again in 14m15.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A04",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What is the deadline for submitting the annual conflict of interest declaration?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0",
+        "leave_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197689, Requested 3595. Please try again in 9m14.688s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A05",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "How many days of annual leave can I carry over to next year, and when do the extra days expire?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "leave_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197689, Requested 4285. Please try again in 14m12.768s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A06",
+      "kind": "answerable",
+      "split": "heldout",
+      "question": "What is the deadline for submitting travel expense claims and what happens if a claim exceeds 25,000 INR?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197689, Requested 3773. Please try again in 10m31.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A07",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "How long must HR keep records of remote work approvals and disciplinary actions?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c1"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197689, Requested 3288. Please try again in 7m2.063999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A08",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "How often is the leave policy reviewed?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197688, Requested 4271. Please try again in 14m6.288s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "A09",
+      "kind": "answerable",
+      "split": "heldout",
+      "question": "What is the daily limit for local transport reimbursement and what documentation is required?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197688, Requested 4291. Please try again in 14m14.927999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "M01",
+      "kind": "multi_doc",
+      "split": "dev",
+      "question": "If a Bluewater employee submits a travel expense claim of INR 30,000 without department head approval and is subsequently found non-compliant during an audit, what are the potential consequences, and how does this compare to the disciplinary process for violating hybrid work core hours?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "travel_expense_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197688, Requested 3679. Please try again in 9m50.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "M02",
+      "kind": "multi_doc",
+      "split": "dev",
+      "question": "What is the daily reimbursement cap for local conveyance, and what is the maximum number of days per week an employee can work from home under the hybrid work policy?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197688, Requested 3784. Please try again in 10m35.904s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "M03",
+      "kind": "multi_doc",
+      "split": "heldout",
+      "question": "If an employee requests 5 days of paternity leave starting next Monday, how many days in advance must they submit the request via the HR portal, and what are the core working hours they must adhere to if they work remotely on the day before the leave starts?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197688, Requested 4316. Please try again in 14m25.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "M04",
+      "kind": "multi_doc",
+      "split": "dev",
+      "question": "If a shore staff member is on a business trip and needs to submit a local conveyance expense claim, what is the maximum daily reimbursement limit, and what specific documentation must be retained for each transaction according to the travel policy, while also ensuring they have completed the mandatory annual compliance training by the deadline specified in the hybrid work policy?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "leave_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197688, Requested 3536. Please try again in 8m48.767999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "G01",
+      "kind": "ambiguous",
+      "split": "dev",
+      "question": "hey, when do they need to get that annual COI form in? i keep forgetting the date",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "travel_expense_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1",
+        "leave_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197687, Requested 3514. Please try again in 8m38.832s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "G02",
+      "kind": "ambiguous",
+      "split": "dev",
+      "question": "hey, like, how long do we usually get to fill out that travel stuff before it's too late? and what's the deal if the bill goes over 25,000 INR?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197687, Requested 3631. Please try again in 9m29.376s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "G03",
+      "kind": "ambiguous",
+      "split": "heldout",
+      "question": "hey, so if someone's working from home, like what time do they actually gotta be on? and do they have to answer their phone or text right away or something?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c1"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197687, Requested 4112. Please try again in 12m57.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "G04",
+      "kind": "ambiguous",
+      "split": "dev",
+      "question": "like, how often do they actually go over the leave rules or whatever?",
+      "expect": "answer",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "leave_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c1"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197687, Requested 3445. Please try again in 8m9.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "R01",
+      "kind": "out_of_scope",
+      "split": "dev",
+      "question": "Can you explain how tax deductions are calculated on my salary slip for the current month?",
+      "expect": "refuse",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "leave_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197687, Requested 3510. Please try again in 8m37.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "R02",
+      "kind": "out_of_scope",
+      "split": "dev",
+      "question": "What is the current market value for the hybrid work stipend, and why haven't you updated the policy to reflect the new inflation rates?",
+      "expect": "refuse",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c1"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197686, Requested 4302. Please try again in 14m18.815999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "R03",
+      "kind": "out_of_scope",
+      "split": "heldout",
+      "question": "Please provide the specific legal interpretation of my redundancy rights under EU labor law based on my contract.",
+      "expect": "refuse",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197686, Requested 4282. Please try again in 14m10.175999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "R04",
+      "kind": "out_of_scope",
+      "split": "dev",
+      "question": "Is the remote work equipment provision policy compliant with the new local data privacy regulations, and how does that affect my personal data storage?",
+      "expect": "refuse",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197686, Requested 4104. Please try again in 12m53.28s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "U01",
+      "kind": "unsupported",
+      "split": "dev",
+      "question": "Can you explain what each line item on my monthly salary slip represents, specifically the difference between gross and net pay?",
+      "expect": "refuse",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "leave_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197686, Requested 3618. Please try again in 9m23.328s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "U02",
+      "kind": "unsupported",
+      "split": "dev",
+      "question": "What are the specific tax deductions being taken out of my paycheck, and how is the amount calculated based on my current salary bracket?",
+      "expect": "refuse",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "travel_expense_policy.pdf#p1#c0",
+        "leave_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "conduct_hybrid_work_policy.pdf#p2#c0"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197686, Requested 3744. Please try again in 10m17.76s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  {
+    "result": {
+      "case_id": "U03",
+      "kind": "unsupported",
+      "split": "heldout",
+      "question": "I noticed a new deduction on my latest pay stub; can you break down the components of my salary slip to show me exactly how my take-home pay is determined?",
+      "expect": "refuse",
+      "answer": "",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": false,
+      "facts_total": 0,
+      "facts_found": 0,
+      "fact_detail": [],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "prompt_defect",
+      "explanation": "Agent produced no valid output: RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvm"
+    },
+    "trace": {
+      "retrieved": [
+        "leave_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p2#c0",
+        "travel_expense_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p2#c0",
+        "conduct_hybrid_work_policy.pdf#p1#c1",
+        "conduct_hybrid_work_policy.pdf#p1#c0",
+        "travel_expense_policy.pdf#p1#c0",
+        "leave_policy.pdf#p1#c1"
+      ],
+      "citations": [],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01krhn32agfh2tq65vgpvmzq18` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197685, Requested 4309. Please try again in 14m21.408s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  }
+]

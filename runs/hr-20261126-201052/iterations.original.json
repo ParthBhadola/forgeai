@@ -1,0 +1,67 @@
+{
+  "changes": [
+    {
+      "iteration": 1,
+      "category": "over_refusal",
+      "action": "critic_patch",
+      "detail": "added rule (written by critic): Answer casual or informal questions if the required facts exist in the provided context, regardless of the user's tone or phrasing style.",
+      "targeted_cases": [
+        "G01",
+        "G04"
+      ],
+      "score_before": 0.765,
+      "score_after": 0.824,
+      "kept": true
+    },
+    {
+      "iteration": 1,
+      "category": "retrieval_miss",
+      "action": "raise_top_k",
+      "detail": "retrieval.top_k 5 -> 8",
+      "targeted_cases": [
+        "M04"
+      ],
+      "score_before": 0.765,
+      "score_after": 0.824,
+      "kept": true
+    },
+    {
+      "iteration": 2,
+      "category": "over_refusal",
+      "action": "answer_when_context_rule",
+      "detail": "added rule: If the excerpts contain the facts the user asks for, answer with them; refuse only when the excerpts do not cover the question or it is on the refuse list.",
+      "targeted_cases": [
+        "G01",
+        "G04"
+      ],
+      "score_before": 0.824,
+      "score_after": 0.529,
+      "kept": false
+    },
+    {
+      "iteration": 2,
+      "category": "prompt_defect",
+      "action": "critic_patch",
+      "detail": "added rule (written by critic): When comparing two processes, explicitly state the specific threshold or trigger condition for each before describing the consequences.",
+      "targeted_cases": [
+        "M01"
+      ],
+      "score_before": 0.824,
+      "score_after": 0.529,
+      "kept": false
+    },
+    {
+      "iteration": 3,
+      "category": "prompt_defect",
+      "action": "critic_patch",
+      "detail": "added rule (written by critic): When comparing two processes, explicitly list the specific procedural steps, documentation requirements, and thresholds for each to ensure no intermediate details are omitted.",
+      "targeted_cases": [
+        "M01"
+      ],
+      "score_before": 0.824,
+      "score_after": 0.0,
+      "kept": false
+    }
+  ],
+  "stop_reason": "two iterations in a row without improvement"
+}

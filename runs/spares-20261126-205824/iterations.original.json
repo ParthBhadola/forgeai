@@ -1,0 +1,63 @@
+{
+  "changes": [
+    {
+      "iteration": 1,
+      "category": "prompt_defect",
+      "action": "critic_patch",
+      "detail": "added rule (written by critic): When answering, incorporate every relevant fact from the provided excerpts, ensuring no applicable detail (e.g., email addresses, part descriptions, conditions, packaging requirements) is omitted.",
+      "targeted_cases": [
+        "A07",
+        "M02",
+        "M04",
+        "G01",
+        "G02"
+      ],
+      "score_before": 0.562,
+      "score_after": null,
+      "kept": false
+    },
+    {
+      "iteration": 1,
+      "category": "hallucination",
+      "action": "strict_numbers_rule",
+      "detail": "added rule: Copy every number, limit and deadline exactly as written in the excerpts or tool results; if a detail is not written there, say it is not covered instead of filling it in.",
+      "targeted_cases": [
+        "A08",
+        "G04"
+      ],
+      "score_before": 0.562,
+      "score_after": null,
+      "kept": false
+    },
+    {
+      "iteration": 2,
+      "category": "prompt_defect",
+      "action": "critic_patch",
+      "detail": "added rule (written by critic): When answering, incorporate every relevant fact from the provided excerpts, ensuring no applicable detail (e.g., email addresses, part descriptions, conditions, packaging requirements) is omitted.",
+      "targeted_cases": [
+        "A07",
+        "M02",
+        "M04",
+        "G01",
+        "G02"
+      ],
+      "score_before": 0.562,
+      "score_after": 0.688,
+      "kept": true
+    },
+    {
+      "iteration": 2,
+      "category": "hallucination",
+      "action": "critic_patch",
+      "detail": "added rule (written by critic): Only include statements that are explicitly supported by the provided excerpts or tool results; omit any claim or detail that cannot be directly verified in the source material.",
+      "targeted_cases": [
+        "A08",
+        "G04"
+      ],
+      "score_before": 0.562,
+      "score_after": 0.688,
+      "kept": true
+    }
+  ],
+  "stop_reason": "no untried fixes left for the remaining failures"
+}

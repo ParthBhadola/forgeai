@@ -1,0 +1,26 @@
+[
+  {
+    "name": "csv_lookup",
+    "proposed": false,
+    "attached": false,
+    "reason": "not proposed"
+  },
+  {
+    "name": "calculator",
+    "proposed": false,
+    "attached": false,
+    "reason": "not proposed"
+  },
+  {
+    "name": "current_date",
+    "proposed": false,
+    "attached": false,
+    "reason": "not proposed"
+  },
+  {
+    "name": "weather",
+    "proposed": false,
+    "attached": false,
+    "reason": "not proposed"
+  }
+]

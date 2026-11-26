@@ -1,0 +1,13 @@
+{
+  "calls": 227,
+  "cache_hits": 21,
+  "invalid_outputs": 0,
+  "prompt_tokens": 295619,
+  "output_tokens": 20186,
+  "seconds": 1360.5163766999613,
+  "tokens_by_model": {
+    "openai/gpt-oss-120b": 27569,
+    "qwen/qwen3.8-27b": 72839,
+    "openai/gpt-oss-20b": 215397
+  }
+}

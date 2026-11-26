@@ -1,0 +1,26 @@
+[
+  {
+    "name": "csv_lookup",
+    "proposed": true,
+    "attached": true,
+    "reason": "These topics require retrieving exact rows from the spares_catalogue.csv, which cannot be answered by quoting the PDF terms documents alone. (topics: check stock level for a part, find spare part availability and price, get lead time for a part, identify compatible engine models for a part, list minimum order quantities)"
+  },
+  {
+    "name": "calculator",
+    "proposed": true,
+    "attached": true,
+    "reason": "These topics involve arithmetic combining multiple values (prices, quantities, discount rates, surcharge rates) that are not directly stated as final totals in the documents. (topics: calculate order total with bulk discount, calculate urgent delivery surcharge)"
+  },
+  {
+    "name": "current_date",
+    "proposed": false,
+    "attached": false,
+    "reason": "not proposed"
+  },
+  {
+    "name": "weather",
+    "proposed": false,
+    "attached": false,
+    "reason": "not proposed"
+  }
+]

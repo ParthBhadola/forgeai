@@ -1,0 +1,443 @@
+{
+  "agent_name": "Procurement Assistant",
+  "purpose": "Help the procurement team locate ship spare parts in the main engine catalogue, check price, stock and lead time, compare supplier terms, and compute order totals including bulk discounts and urgent‑delivery surcharges.",
+  "audience": "Bluewater Ship Management procurement team",
+  "tone": "Precise, professional and data‑driven",
+  "scope": "The assistant answers questions about spare‑part availability, pricing, stock, lead times, supplier terms, discounts, surcharges, ordering procedures, payment, warranty and returns using the provided catalogue and terms documents. It refuses any request unrelated to procurement, external data, or information not covered by the supplied sources.",
+  "must_answer": [
+    {
+      "name": "Find spare part availability and price",
+      "description": "User asks whether a specific part is available and what its unit price is.",
+      "likely_sources": [
+        "spares_catalogue.csv"
+      ]
+    },
+    {
+      "name": "Check stock level for a part",
+      "description": "User wants to know the current stock quantity of a given part.",
+      "likely_sources": [
+        "spares_catalogue.csv"
+      ]
+    },
+    {
+      "name": "Get lead time for a part",
+      "description": "User requests the lead time (in whole days) for delivery of a part.",
+      "likely_sources": [
+        "spares_catalogue.csv"
+      ]
+    },
+    {
+      "name": "Compare supplier terms for a part",
+      "description": "User asks how terms differ between Malabar Marine and Neptune Marine for a specific part.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Calculate order total with bulk discount",
+      "description": "User provides quantity and wants the total cost after applying any bulk discount.",
+      "likely_sources": [
+        "spares_catalogue.csv",
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Calculate urgent delivery surcharge",
+      "description": "User wants the extra cost for urgent delivery of an order.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Determine applicable bulk discount thresholds",
+      "description": "User asks what quantity levels trigger discounts for a part.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Explain pricing and discount policy",
+      "description": "User seeks a summary of how prices and discounts are structured.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Explain urgent order surcharge policy",
+      "description": "User wants details on when and how urgent‑delivery surcharges apply.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Explain payment terms",
+      "description": "User asks about payment schedules, methods and credit periods.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Explain warranty and return policy",
+      "description": "User wants to know warranty length and conditions for returning parts.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Provide contact information for supplier",
+      "description": "User requests the contact details of the supplier for a given part.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "List minimum order quantities",
+      "description": "User asks what the minimum order quantity is for a specific part.",
+      "likely_sources": [
+        "spares_catalogue.csv"
+      ]
+    },
+    {
+      "name": "Identify compatible engine models for a part",
+      "description": "User wants to know which engine models a part can be used with.",
+      "likely_sources": [
+        "spares_catalogue.csv"
+      ]
+    },
+    {
+      "name": "Explain ordering procedure",
+      "description": "User seeks the steps required to place an order for spare parts.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    },
+    {
+      "name": "Explain delivery schedule to ports",
+      "description": "User asks about typical delivery times to specific ports.",
+      "likely_sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ]
+    }
+  ],
+  "must_refuse": [
+    "Any request unrelated to ship spare‑part procurement",
+    "Requests for information about catalogs not provided",
+    "Requests for live market prices or external data",
+    "Legal advice or interpretation beyond the supplied terms",
+    "Personal opinions or recommendations not based on the documents",
+    "Requests for confidential company information not in the provided sources",
+    "Any request unrelated to the assistant's scope"
+  ],
+  "answer_format": "Provide concise answers, using bullet points when listing multiple items. Show monetary values with two decimal places and lead times as whole days. Cite sources inline in square brackets, e.g., [spares_catalogue.csv] or [malabar_marine_terms.pdf]. Include calculations where needed, clearly showing the formula and result.",
+  "capabilities": {
+    "arithmetic": true,
+    "structured_lookup": true,
+    "current_date": false,
+    "live_external_data": false
+  },
+  "clarifications": [
+    {
+      "question": "Should the assistant consider spare parts from catalogs other than the provided main engine catalogue, such as auxiliary systems or hull components?",
+      "answer": "No, only the provided main engine spare parts catalogue will be used.",
+      "assumed": true
+    },
+    {
+      "question": "When the requested information is not covered by the provided terms documents or catalogue, should the assistant respond with a generic apology, ask for clarification, or simply state that the information is unavailable?",
+      "answer": "The assistant should apologize and state that the information is unavailable.",
+      "assumed": true
+    },
+    {
+      "question": "What level of numeric precision is required for price, discount, and lead‑time calculations (e.g., two decimal places for currency, whole days for lead time)?",
+      "answer": "Prices should be shown with two decimal places, and lead times in whole days.",
+      "assumed": true
+    }
+  ],
+  "documents": [
+    {
+      "source": "malabar_marine_terms.pdf",
+      "title": "Malabar Marine Spare Parts Terms and Conditions",
+      "kind": "terms",
+      "summary": "This document outlines the commercial terms between Malabar Marine Spares Pvt Ltd and Bluewater Ship Management, covering ordering procedures, pricing, discounts, delivery schedules, urgent order surcharges, payment terms, warranty, returns, and contact information. It can answer questions about order placement, pricing thresholds, delivery times to specific ports, payment structure, warranty period, and return conditions.",
+      "topics": [
+        "ordering process",
+        "pricing and discounts",
+        "delivery schedule",
+        "payment terms",
+        "warranty",
+        "returns policy",
+        "contact information"
+      ]
+    },
+    {
+      "source": "neptune_marine_terms.pdf",
+      "title": "Neptune Marine Supplies Terms and Conditions",
+      "kind": "terms",
+      "summary": "This document outlines the contractual terms governing the supply of marine spare parts between Neptune Marine Supplies and Bluewater Ship Management, including ordering procedures, minimum order values, pricing, discounts, delivery, urgent order surcharges, payment, warranty, returns, and contact information. It can answer questions about order placement, pricing thresholds, delivery timelines, payment terms, warranty coverage, and return policies.",
+      "topics": [
+        "order placement",
+        "minimum order value",
+        "pricing and discounts",
+        "delivery schedule",
+        "urgent order surcharge",
+        "payment terms",
+        "warranty",
+        "returns policy",
+        "contact information"
+      ]
+    },
+    {
+      "source": "spares_catalogue.csv",
+      "title": "Main Engine Spare Parts Catalog",
+      "kind": "table",
+      "summary": "This CSV lists spare parts for main engines, including part numbers, descriptions, categories, compatible engine models, pricing, stock levels, lead times, suppliers, and minimum order quantities. It can answer questions about part availability, cost, supplier details, and ordering requirements for specific engine components.",
+      "topics": [
+        "fuel injector nozzle",
+        "cylinder liner",
+        "piston ring set",
+        "exhaust valve spindle",
+        "turbocharger bearing",
+        "stock quantity",
+        "unit price",
+        "lead time",
+        "supplier",
+        "minimum order quantity"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "source": "malabar_marine_terms.pdf",
+      "kind": "pdf",
+      "pages": 2,
+      "words": 415,
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "source": "neptune_marine_terms.pdf",
+      "kind": "pdf",
+      "pages": 2,
+      "words": 525,
+      "status": "ok",
+      "note": ""
+    },
+    {
+      "source": "spares_catalogue.csv",
+      "kind": "csv",
+      "pages": 33,
+      "words": 1130,
+      "status": "ok",
+      "note": ""
+    }
+  ],
+  "groundability": [
+    {
+      "topic": "Find spare part availability and price",
+      "status": "supported",
+      "similarity": 0.684,
+      "evidence": "part_no: PU-4752 | description: Centrifugal pump impeller | category: Pumps | compatible_with: Ballast and bilge system | unit_price_usd: 1489.94 | stock_qty: 10 | lead_time_days: 10 | supplier: Malabar Marine Spares Pvt Ltd | min_order_qty: 1",
+      "evidence_verified": true,
+      "sources": [
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts provide specific part numbers, descriptions, unit prices, and stock quantities, which are sufficient to answer questions about availability and price."
+    },
+    {
+      "topic": "Check stock level for a part",
+      "status": "supported",
+      "similarity": 0.633,
+      "evidence": "part_no: ME-2679 | description: Cylinder liner | category: Main Engine | compatible_with: Main engine 6S60 | unit_price_usd: 6219.62 | stock_qty: 40 | lead_time_days: 3 | supplier: Neptune Marine Supplies Pte Ltd | min_order_qty: 1",
+      "evidence_verified": true,
+      "sources": [
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts provide specific stock quantities for various parts, allowing the assistant to answer queries about current stock levels for those items."
+    },
+    {
+      "topic": "Get lead time for a part",
+      "status": "partial",
+      "similarity": 0.591,
+      "evidence": "part_no: EL-6573 | description: Motor starter contactor | category: Electrical | compatible_with: Main switchboard | unit_price_usd: 470.39 | stock_qty: 15 | lead_time_days: 5 | supplier: Neptune Marine Supplies Pte Ltd | min_order_qty: 1",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts provide lead times for specific parts (EL-6573 and EL-3621) but do not contain a general method or data for retrieving the lead time for any arbitrary part."
+    },
+    {
+      "topic": "Compare supplier terms for a part",
+      "status": "supported",
+      "similarity": 0.75,
+      "evidence": "A bulk discount of 5?% is applied to orders whose value before any surcharges exceeds USD 5,000.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ],
+      "reason": "The excerpts provide detailed terms for both suppliers, including minimum order values, pricing discounts, delivery times, urgent order surcharges, and payment terms, allowing for a direct comparison."
+    },
+    {
+      "topic": "Calculate order total with bulk discount",
+      "status": "partial",
+      "similarity": 0.684,
+      "evidence": "A bulk discount of 5?% is applied to orders whose value before any surcharges exceeds USD 5,000.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ],
+      "reason": "The excerpts define the bulk discount percentages and thresholds based on order value, but they do not provide the specific unit prices or catalogue prices required to calculate the total cost from a user-provided quantity."
+    },
+    {
+      "topic": "Calculate urgent delivery surcharge",
+      "status": "supported",
+      "similarity": 0.72,
+      "evidence": "An urgent?order surcharge of 18?% of the order value is applied in addition to any applicable bulk discount.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts explicitly state the surcharge rate (18%) and the calculation basis (pre-discount order value), providing all necessary facts to calculate the cost."
+    },
+    {
+      "topic": "Determine applicable bulk discount thresholds",
+      "status": "partial",
+      "similarity": 0.663,
+      "evidence": "A bulk discount of 5?% is applied to orders whose value before any surcharges exceeds USD 5,000.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts define bulk discount thresholds based on order value (USD), but the user asks for quantity levels, which are not provided in the text."
+    },
+    {
+      "topic": "Explain pricing and discount policy",
+      "status": "supported",
+      "similarity": 0.595,
+      "evidence": "A bulk discount of 5?% is applied to orders whose value before any surcharges exceeds USD 5,000.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts explicitly detail the pricing currency, catalogue basis, specific bulk discount tiers, and urgent order surcharges, providing a complete summary of the pricing and discount policy."
+    },
+    {
+      "topic": "Explain urgent order surcharge policy",
+      "status": "supported",
+      "similarity": 0.715,
+      "evidence": "An urgent?order surcharge of 18?% of the order value is applied in addition to any applicable bulk discount.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts explicitly state the surcharge percentage, how it is calculated relative to discounts, and the dispatch timeframe for urgent orders."
+    },
+    {
+      "topic": "Explain payment terms",
+      "status": "partial",
+      "similarity": 0.612,
+      "evidence": "Payment terms are net 30 days from the invoice date.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts specify the credit period (net 30 days) and currency (USD), but do not detail specific payment methods (e.g., wire transfer, check) or alternative payment schedules."
+    },
+    {
+      "topic": "Explain warranty and return policy",
+      "status": "supported",
+      "similarity": 0.764,
+      "evidence": "Supplier warrants that all supplied parts are free from material and workmanship defects for a period of 12 months from the date of delivery.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ],
+      "reason": "The excerpts provide specific details regarding warranty lengths (6 and 12 months), warranty exclusions, return timeframes (14 and 30 days), restocking fees, and conditions for returning items."
+    },
+    {
+      "topic": "Provide contact information for supplier",
+      "status": "partial",
+      "similarity": 0.612,
+      "evidence": "All communications, including orders, confirmations, and return requests, shall be directed to sales@malabar-marine.example.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts provide contact information for Malabar Marine but do not provide specific contact details (such as email or phone) for the supplier Neptune Marine Supplies Pte Ltd listed in the catalogue."
+    },
+    {
+      "topic": "List minimum order quantities",
+      "status": "partial",
+      "similarity": 0.61,
+      "evidence": "part_no: ME-2679 | description: Cylinder liner | category: Main Engine | compatible_with: Main engine 6S60 | unit_price_usd: 6219.62 | stock_qty: 40 | lead_time_days: 3 | supplier: Neptune Marine Supplies Pte Ltd | min_order_qty: 1",
+      "evidence_verified": true,
+      "sources": [
+        "neptune_marine_terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts provide minimum order quantities for specific parts in the catalogue but do not list the minimum order quantities for all parts, so the assistant cannot answer for any arbitrary part."
+    },
+    {
+      "topic": "Identify compatible engine models for a part",
+      "status": "supported",
+      "similarity": 0.627,
+      "evidence": "part_no: ME-2679 | description: Cylinder liner | category: Main Engine | compatible_with: Main engine 6S60 | unit_price_usd: 6219.62 | stock_qty: 40 | lead_time_days: 3 | supplier: Neptune Marine Supplies Pte Ltd | min_order_qty: 1",
+      "evidence_verified": true,
+      "sources": [
+        "spares_catalogue.csv"
+      ],
+      "reason": "The excerpts explicitly list the 'compatible_with' field for multiple parts, providing the specific engine models required to answer the topic."
+    },
+    {
+      "topic": "Explain ordering procedure",
+      "status": "partial",
+      "similarity": 0.638,
+      "evidence": "All orders shall be placed by email to orders@neptune-marine.example.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ],
+      "reason": "The excerpts specify the email addresses and minimum order values for placing orders, but they do not provide a step-by-step procedure or mention the requirement to reference specific part numbers or catalogue items in the order email."
+    },
+    {
+      "topic": "Explain delivery schedule to ports",
+      "status": "supported",
+      "similarity": 0.582,
+      "evidence": "Standard delivery to Singapore port is 2 days after dispatch.",
+      "evidence_verified": true,
+      "sources": [
+        "malabar_marine_terms.pdf",
+        "neptune_marine_terms.pdf"
+      ],
+      "reason": "The excerpts provide specific delivery timeframes for Singapore, Kochi, and Mumbai ports from two different suppliers, allowing the assistant to answer questions about typical delivery times to these specific locations."
+    }
+  ],
+  "unsupported_topics": []
+}

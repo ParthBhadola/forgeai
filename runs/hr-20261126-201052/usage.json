@@ -1,0 +1,8 @@
+{
+  "calls": 183,
+  "cache_hits": 8,
+  "invalid_outputs": 0,
+  "prompt_tokens": 345451,
+  "output_tokens": 14625,
+  "seconds": 1666.5510673999524
+}

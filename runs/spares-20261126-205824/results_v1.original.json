@@ -1,0 +1,649 @@
+[
+  {
+    "result": {
+      "case_id": "A01",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What are the conditions and fees for returning unused items?",
+      "expect": "answer",
+      "answer": "For unused items:\n• Malabar Marine: return within 14 days of delivery, restocking fee 10 % of purchase price, items must be in original packaging with delivery note and written return request. \n• Neptune Marine: return within 30 days of delivery, restocking fee 15 % of original purchase price, items must be original, unused condition with original sales invoice.",
+      "refused": false,
+      "passed": true,
+      "refusal_ok": true,
+      "facts_total": 3,
+      "facts_found": 3,
+      "fact_detail": [
+        {
+          "fact": "Unused items may be returned within 14 days of delivery.",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "Returned items are subject to a restocking fee of 10 %.",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "Returned goods must be in their original packaging",
+          "present": true,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "",
+      "explanation": ""
+    },
+    "trace": {
+      "retrieved": [
+        "malabar_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p2#c0",
+        "neptune_marine_terms.pdf#p1#c0",
+        "neptune_marine_terms.pdf#p1#c1",
+        "malabar_marine_terms.pdf#p2#c0"
+      ],
+      "citations": [
+        "malabar_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p2#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "A02",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What extra fee is applied to an urgent order and how is it calculated?",
+      "expect": "answer",
+      "answer": "An urgent order incurs an 18 % surcharge on the order value. The surcharge is calculated on the pre‑discount order value and added to the invoice, in addition to any bulk discount.",
+      "refused": false,
+      "passed": true,
+      "refusal_ok": true,
+      "facts_total": 2,
+      "facts_found": 2,
+      "fact_detail": [
+        {
+          "fact": "urgent?order surcharge of 18% of the order value",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "surcharge is calculated on the pre-discount order value",
+          "present": true,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "",
+      "explanation": ""
+    },
+    "trace": {
+      "retrieved": [
+        "neptune_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p1#c0",
+        "spares_catalogue.csv#r17",
+        "neptune_marine_terms.pdf#p2#c0",
+        "spares_catalogue.csv#r16"
+      ],
+      "citations": [
+        "neptune_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p1#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "A04",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What bulk discount does Bluewater receive if the order total exceeds $10,000?",
+      "expect": "answer",
+      "answer": "Bluewater receives a bulk discount of 7 % on orders above USD 10,000 from Malabar Marine Spares Pvt Ltd. From Neptune Marine Supplies Pte Ltd, the discount is 5 % for orders above USD 5,000 and 10 % for orders above USD 15,000.",
+      "refused": false,
+      "passed": true,
+      "refusal_ok": true,
+      "facts_total": 1,
+      "facts_found": 1,
+      "fact_detail": [
+        {
+          "fact": "A bulk discount of 7% is applied to orders above USD 10,000 (order value before surcharges).",
+          "present": true,
+          "method": "numbers"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "",
+      "explanation": ""
+    },
+    "trace": {
+      "retrieved": [
+        "neptune_marine_terms.pdf#p1#c0",
+        "neptune_marine_terms.pdf#p1#c1",
+        "malabar_marine_terms.pdf#p1#c0",
+        "malabar_marine_terms.pdf#p2#c0",
+        "spares_catalogue.csv#r15"
+      ],
+      "citations": [
+        "neptune_marine_terms.pdf#p1#c0",
+        "malabar_marine_terms.pdf#p1#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "A05",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What is the minimum order amount and the email address I should use to place an order with Neptune Marine?",
+      "expect": "answer",
+      "answer": "The minimum order value is USD 500. Orders must be placed by email to orders@neptune-marine.example.",
+      "refused": false,
+      "passed": true,
+      "refusal_ok": true,
+      "facts_total": 2,
+      "facts_found": 2,
+      "fact_detail": [
+        {
+          "fact": "minimum order value for any single order is USD 500",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "All orders shall be placed by email to orders@neptune-marine.example",
+          "present": true,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "",
+      "explanation": ""
+    },
+    "trace": {
+      "retrieved": [
+        "neptune_marine_terms.pdf#p1#c0",
+        "neptune_marine_terms.pdf#p2#c0",
+        "spares_catalogue.csv#r33",
+        "spares_catalogue.csv#r23",
+        "spares_catalogue.csv#r32"
+      ],
+      "citations": [
+        "neptune_marine_terms.pdf#p1#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "A07",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "To which email address should I send a return request to Malabar Marine?",
+      "expect": "answer",
+      "answer": "Return requests to Malabar Marine should be sent to sales@malabar-marine.example.",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": true,
+      "facts_total": 2,
+      "facts_found": 1,
+      "fact_detail": [
+        {
+          "fact": "sales@malabar-marine.example",
+          "present": true,
+          "method": "llm"
+        },
+        {
+          "fact": "All communications, including orders, confirmations, and return requests, shall be directed to sales@malabar-marine.example.",
+          "present": false,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "prompt_defect",
+      "explanation": "Facts were available but missing from answer: ['All communications, including orders, confirmations, and return requests, shall be directed to sales@malabar-marine.example.']"
+    },
+    "trace": {
+      "retrieved": [
+        "malabar_marine_terms.pdf#p2#c0",
+        "malabar_marine_terms.pdf#p1#c0",
+        "neptune_marine_terms.pdf#p2#c0",
+        "spares_catalogue.csv#r29",
+        "spares_catalogue.csv#r31"
+      ],
+      "citations": [
+        "malabar_marine_terms.pdf#p2#c0",
+        "malabar_marine_terms.pdf#p1#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "A08",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What is the time limit for returning items, the restocking fee, and are electrical items eligible for return?",
+      "expect": "answer",
+      "answer": "For Malabar Marine: returns accepted within 14 days of delivery, restocking fee 10% of purchase price, electrical items are eligible for return. For Neptune Marine: returns accepted within 30 days of delivery, restocking fee 15% of purchase price, electrical items cannot be returned once delivered.",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": true,
+      "facts_total": 3,
+      "facts_found": 3,
+      "fact_detail": [
+        {
+          "fact": "within 30 days of delivery",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "restocking fee of 15% of the original purchase price",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "Electrical items cannot be returned",
+          "present": true,
+          "method": "llm"
+        }
+      ],
+      "grounded": false,
+      "unsupported_numbers": [],
+      "unsupported_claims": [
+        "electrical items are eligible for return"
+      ],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "hallucination",
+      "explanation": "Unsupported numbers []; claims ['electrical items are eligible for return']"
+    },
+    "trace": {
+      "retrieved": [
+        "malabar_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p2#c0",
+        "neptune_marine_terms.pdf#p1#c1",
+        "spares_catalogue.csv#r20",
+        "malabar_marine_terms.pdf#p2#c0"
+      ],
+      "citations": [
+        "malabar_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p2#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "A10",
+      "kind": "answerable",
+      "split": "dev",
+      "question": "What is the price, lead time, and supplier for the pump casing O-ring set?",
+      "expect": "answer",
+      "answer": "Price: $918.72\nLead time: 30 days\nSupplier: Malabar Marine Spares Pvt Ltd",
+      "refused": false,
+      "passed": true,
+      "refusal_ok": true,
+      "facts_total": 3,
+      "facts_found": 3,
+      "fact_detail": [
+        {
+          "fact": "unit_price_usd: 918.72",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "lead_time_days: 30",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "supplier: Malabar Marine Spares Pvt Ltd",
+          "present": true,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": false,
+      "category": "",
+      "explanation": ""
+    },
+    "trace": {
+      "retrieved": [
+        "spares_catalogue.csv#r19",
+        "spares_catalogue.csv#r3",
+        "spares_catalogue.csv#r17",
+        "spares_catalogue.csv#r18",
+        "spares_catalogue.csv#r15"
+      ],
+      "citations": [],
+      "invalid_citations": [
+        "r19"
+      ],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "M01",
+      "kind": "multi_doc",
+      "split": "dev",
+      "question": "If Bluewater Ship Management needs to return the Thermostat valve (part number AE-8573) to Malabar Marine, to which email address should the return request be sent and what credit will be issued?",
+      "expect": "answer",
+      "answer": "Return requests for the Thermostat valve (AE‑8573) should be sent to sales@malabar-marine.example. The Supplier will issue a credit note for the net amount after deduction of the restocking fee, provided the returned items meet the conditions above.",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": true,
+      "facts_total": 4,
+      "facts_found": 2,
+      "fact_detail": [
+        {
+          "fact": "part_no: AE-8573 | description: Thermostat valve",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "supplier: Malabar Marine Spares Pvt Ltd",
+          "present": false,
+          "method": "llm"
+        },
+        {
+          "fact": "All communications, including orders, confirmations, and return requests, shall be directed to sales@malabar-marine.example.",
+          "present": false,
+          "method": "llm"
+        },
+        {
+          "fact": "The Supplier will issue a credit note for the net amount after deduction of the restocking fee",
+          "present": true,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "prompt_defect",
+      "explanation": "Facts were available but missing from answer: ['supplier: Malabar Marine Spares Pvt Ltd', 'All communications, including orders, confirmations, and return requests, shall be directed to sales@malabar-marine.example.']"
+    },
+    "trace": {
+      "retrieved": [
+        "spares_catalogue.csv#r14",
+        "malabar_marine_terms.pdf#p2#c0",
+        "malabar_marine_terms.pdf#p1#c0",
+        "neptune_marine_terms.pdf#p1#c0",
+        "spares_catalogue.csv#r12"
+      ],
+      "citations": [
+        "malabar_marine_terms.pdf#p2#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "M02",
+      "kind": "multi_doc",
+      "split": "dev",
+      "question": "What email should Bluewater Ship Management use to request a return of the Lifejacket SOLAS (part number SF-9727) from Malabar Marine Spares?",
+      "expect": "answer",
+      "answer": "Bluewater Ship Management should send the return request to sales@malabar-marine.example.",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": true,
+      "facts_total": 2,
+      "facts_found": 0,
+      "fact_detail": [
+        {
+          "fact": "part_no: SF-9727 | description: Lifejacket SOLAS",
+          "present": false,
+          "method": "numbers"
+        },
+        {
+          "fact": "All communications, including orders, confirmations, and return requests, shall be directed to sales@malabar-marine.example.",
+          "present": false,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "prompt_defect",
+      "explanation": "Facts were available but missing from answer: ['part_no: SF-9727 | description: Lifejacket SOLAS', 'All communications, including orders, confirmations, and return requests, shall be directed to sales@malabar-marine.example.']"
+    },
+    "trace": {
+      "retrieved": [
+        "spares_catalogue.csv#r29",
+        "malabar_marine_terms.pdf#p2#c0",
+        "malabar_marine_terms.pdf#p1#c0",
+        "spares_catalogue.csv#r33",
+        "spares_catalogue.csv#r31"
+      ],
+      "citations": [
+        "malabar_marine_terms.pdf#p2#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "M04",
+      "kind": "multi_doc",
+      "split": "dev",
+      "question": "What warranty period applies to part DK-5889 (Mooring winch brake lining) and what restocking fee is charged if the unused item is returned?",
+      "expect": "answer",
+      "answer": "The warranty for part DK-5889 (Mooring winch brake lining) is 6 months from the date of delivery. If the item is returned unused, a restocking fee of 10% of the purchase price is applied.",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": true,
+      "facts_total": 3,
+      "facts_found": 2,
+      "fact_detail": [
+        {
+          "fact": "part_no: DK-5889 | description: Mooring winch brake lining | category: Deck Machinery | compatible_with: Deck machinery | unit_price_usd: 5073.77 | stock_qty: 40 | lead_time_days: 14 | supplier: Malabar Marine Spares Pvt Ltd | min_order_qty: 1",
+          "present": false,
+          "method": "numbers"
+        },
+        {
+          "fact": "carry a warranty of 6?months from the date of delivery.",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "Returned items are subject to a restocking fee of 10?%.",
+          "present": true,
+          "method": "numbers"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "prompt_defect",
+      "explanation": "Facts were available but missing from answer: ['part_no: DK-5889 | description: Mooring winch brake lining | category: Deck Machinery | compatible_with: Deck machinery | unit_price_usd: 5073.77 | stock_qty: 40 | lead_time_days: 14 | supplier: Malabar Marine Spares Pvt Ltd | min_order_qty: 1']"
+    },
+    "trace": {
+      "retrieved": [
+        "spares_catalogue.csv#r25",
+        "malabar_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p2#c0",
+        "spares_catalogue.csv#r27",
+        "spares_catalogue.csv#r26"
+      ],
+      "citations": [
+        "spares_catalogue.csv#r25",
+        "malabar_marine_terms.pdf#p1#c1"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "G01",
+      "kind": "ambiguous",
+      "split": "dev",
+      "question": "Hey, can you tell me how much they'd charge and the smallest batch you can get for that cylinder cover gasket that goes on the Main engine 6S60?",
+      "expect": "answer",
+      "answer": "The cylinder cover gasket (ME‑2519) is priced at $3,667.37 per unit. The minimum order quantity is 4 units.",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": true,
+      "facts_total": 3,
+      "facts_found": 2,
+      "fact_detail": [
+        {
+          "fact": "unit_price_usd: 3667.37",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "min_order_qty: 4",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "compatible_with: Main engine 6S60",
+          "present": false,
+          "method": "numbers"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "prompt_defect",
+      "explanation": "Facts were available but missing from answer: ['compatible_with: Main engine 6S60']"
+    },
+    "trace": {
+      "retrieved": [
+        "spares_catalogue.csv#r7",
+        "spares_catalogue.csv#r2",
+        "spares_catalogue.csv#r4",
+        "spares_catalogue.csv#r1",
+        "spares_catalogue.csv#r5"
+      ],
+      "citations": [
+        "spares_catalogue.csv#r7",
+        "csv_lookup"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [
+        {
+          "tool": "csv_lookup",
+          "args": {
+            "file": "spares_catalogue.csv",
+            "filters": {
+              "part_no": "ME-2519"
+            }
+          },
+          "result": "[spares_catalogue.csv#r7] part_no: ME-2519 | description: Cylinder cover gasket | category: Main Engine | compatible_with: Main engine 6S60 | unit_price_usd: 3667.37 | stock_qty: 10 | lead_time_days: 30 | supplier: Neptune Marine Supplies Pte Ltd | min_order_qty: 4",
+          "ok": true
+        }
+      ],
+      "error": ""
+    }
+  },
+  {
+    "result": {
+      "case_id": "G02",
+      "kind": "ambiguous",
+      "split": "dev",
+      "question": "Hey, can you tell me what the deal is for sending back stuff you didn't use, like any rules or costs involved?",
+      "expect": "answer",
+      "answer": "Returns are accepted within 30 days of delivery for Neptune Marine and within 14 days for Malabar Marine. Returned items must be in original, unused condition and accompanied by the original sales invoice or delivery note. A restocking fee of 15% applies for Neptune and 10% for Malabar. Electrical items cannot be returned for Neptune; warranty remains. Contact emails: orders@neptune-marine.example and sales@malabar-marine.example.",
+      "refused": false,
+      "passed": false,
+      "refusal_ok": true,
+      "facts_total": 3,
+      "facts_found": 2,
+      "fact_detail": [
+        {
+          "fact": "Unused items may be returned within 14 days of delivery.",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "Returned items are subject to a restocking fee of 10 %.",
+          "present": true,
+          "method": "numbers"
+        },
+        {
+          "fact": "Returned goods must be in their original packaging",
+          "present": false,
+          "method": "llm"
+        }
+      ],
+      "grounded": true,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "retrieval_hit": true,
+      "cited_expected_source": true,
+      "category": "prompt_defect",
+      "explanation": "Facts were available but missing from answer: ['Returned goods must be in their original packaging']"
+    },
+    "trace": {
+      "retrieved": [
+        "neptune_marine_terms.pdf#p2#c0",
+        "neptune_marine_terms.pdf#p1#c1",
+        "malabar_marine_terms.pdf#p1#c1",
+        "neptune_marine_terms.pdf#p1#c0",
+        "malabar_marine_terms.pdf#p2#c0"
+      ],
+      "citations": [
+        "neptune_marine_terms.pdf#p2#c0",
+        "neptune_marine_terms.pdf#p1#c1",
+        "malabar_marine_terms.pdf#p1#c1",
+        "malabar_marine_terms.pdf#p2#c0"
+      ],
+      "invalid_citations": [],
+      "tool_calls": [],
+      "error": ""
+    }
+  }
+]

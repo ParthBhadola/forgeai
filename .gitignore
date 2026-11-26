@@ -1,6 +1,6 @@
-﻿.venv/
+.venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-runs/*/cache/
+.cache/
 .env
