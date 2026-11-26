@@ -1,0 +1,34 @@
+part_no,description,category,compatible_with,unit_price_usd,stock_qty,lead_time_days,supplier,min_order_qty
+ME-2824,Fuel injector nozzle,Main Engine,Main engine 6S60,615.09,6,5,Neptune Marine Supplies Pte Ltd,1
+ME-2679,Cylinder liner,Main Engine,Main engine 6S60,6219.62,40,3,Neptune Marine Supplies Pte Ltd,1
+ME-1488,Piston ring set,Main Engine,Main engine 6S60,1205.78,4,14,Neptune Marine Supplies Pte Ltd,4
+ME-4257,Exhaust valve spindle,Main Engine,Main engine 6S60,6557.77,40,10,Neptune Marine Supplies Pte Ltd,2
+ME-5557,Turbocharger bearing,Main Engine,Main engine 6S60,7361.1,0,30,Neptune Marine Supplies Pte Ltd,10
+ME-7924,Fuel pump plunger,Main Engine,Main engine 6S60,3326.15,2,5,Neptune Marine Supplies Pte Ltd,1
+ME-2519,Cylinder cover gasket,Main Engine,Main engine 6S60,3667.37,10,30,Neptune Marine Supplies Pte Ltd,4
+ME-5333,Starting air valve,Main Engine,Main engine 6S60,7341.3,25,14,Neptune Marine Supplies Pte Ltd,2
+AE-2291,Connecting rod bearing,Auxiliary Engine,Aux genset DG-500,1415.94,10,14,Neptune Marine Supplies Pte Ltd,10
+AE-2139,Cooling water pump seal,Auxiliary Engine,Aux genset DG-500,190.9,4,30,Malabar Marine Spares Pvt Ltd,1
+AE-4814,Lube oil filter element,Auxiliary Engine,Aux genset DG-500,2176.89,15,7,Malabar Marine Spares Pvt Ltd,10
+AE-6977,Governor actuator,Auxiliary Engine,Aux genset DG-500,473.62,10,5,Malabar Marine Spares Pvt Ltd,10
+AE-2169,Fuel injection pipe,Auxiliary Engine,Aux genset DG-500,1554.1,2,14,Neptune Marine Supplies Pte Ltd,1
+AE-8573,Thermostat valve,Auxiliary Engine,Aux genset DG-500,998.28,40,5,Malabar Marine Spares Pvt Ltd,1
+PU-4752,Centrifugal pump impeller,Pumps,Ballast and bilge system,1489.94,10,10,Malabar Marine Spares Pvt Ltd,1
+PU-4456,Mechanical seal kit,Pumps,Ballast and bilge system,1648.86,10,5,Malabar Marine Spares Pvt Ltd,2
+PU-8517,Bilge pump diaphragm,Pumps,Ballast and bilge system,308.6,2,5,Malabar Marine Spares Pvt Ltd,10
+PU-8019,Gear pump shaft,Pumps,Ballast and bilge system,1622.21,15,7,Malabar Marine Spares Pvt Ltd,1
+PU-9348,Pump casing O-ring set,Pumps,Ballast and bilge system,918.72,0,30,Malabar Marine Spares Pvt Ltd,1
+EL-3621,Circuit breaker 400A,Electrical,Main switchboard,2790.99,15,14,Neptune Marine Supplies Pte Ltd,2
+EL-7252,Alternator AVR,Electrical,Main switchboard,2121.98,25,14,Neptune Marine Supplies Pte Ltd,4
+EL-1188,Navigation light LED unit,Electrical,Main switchboard,2409.77,0,21,Neptune Marine Supplies Pte Ltd,10
+EL-6573,Motor starter contactor,Electrical,Main switchboard,470.39,15,5,Neptune Marine Supplies Pte Ltd,1
+EL-5315,Battery charger module,Electrical,Main switchboard,3404.14,2,14,Neptune Marine Supplies Pte Ltd,10
+DK-5889,Mooring winch brake lining,Deck Machinery,Deck machinery,5073.77,40,14,Malabar Marine Spares Pvt Ltd,1
+DK-7126,Windlass hydraulic motor,Deck Machinery,Deck machinery,4610.69,40,30,Malabar Marine Spares Pvt Ltd,4
+DK-6310,Hatch cover seal,Deck Machinery,Deck machinery,3008.34,0,7,Malabar Marine Spares Pvt Ltd,1
+DK-1949,Crane wire rope 22mm,Deck Machinery,Deck machinery,1559.1,0,3,Malabar Marine Spares Pvt Ltd,1
+SF-9727,Lifejacket SOLAS,Safety,Life-saving appliances,698.62,2,21,Malabar Marine Spares Pvt Ltd,4
+SF-3705,Immersion suit,Safety,Life-saving appliances,267.95,15,5,Neptune Marine Supplies Pte Ltd,10
+SF-6107,Fire extinguisher CO2 6kg,Safety,Life-saving appliances,383.13,10,10,Malabar Marine Spares Pvt Ltd,1
+SF-5061,EEBD breathing set,Safety,Life-saving appliances,233.24,10,3,Neptune Marine Supplies Pte Ltd,4
+SF-4608,Lifebuoy light,Safety,Life-saving appliances,46.18,0,5,Neptune Marine Supplies Pte Ltd,1

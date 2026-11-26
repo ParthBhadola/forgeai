@@ -1,0 +1,1 @@
+I need an assistant for our procurement team that helps find ship spare parts in our catalogue, checks price, stock and lead time, compares supplier terms and works out order totals including bulk discounts and urgent-delivery surcharges. It should be precise with numbers and refuse anything not related to procurement.
