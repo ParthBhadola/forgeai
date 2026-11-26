@@ -21,7 +21,7 @@
       "over_refusal": 2
     },
     "tokens_used": 154169,
-    "seconds": 1685.8
+    "seconds": 0.0
   },
   {
     "version": 1,
@@ -43,7 +43,7 @@
       "over_refusal": 2
     },
     "tokens_used": 279570,
-    "seconds": 1706.6
+    "seconds": 0.0
   },
   {
     "version": 2,
@@ -63,7 +63,7 @@
       "over_refusal": 1
     },
     "tokens_used": 359252,
-    "seconds": 1721.9
+    "seconds": 0.0
   },
   {
     "version": 3,
@@ -76,6 +76,6 @@
     "by_kind": {},
     "failures_by_category": {},
     "tokens_used": 360076,
-    "seconds": 1721.9
+    "seconds": 0.0
   }
 ]

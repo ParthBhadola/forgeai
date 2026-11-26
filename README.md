@@ -27,6 +27,31 @@ brief + docs
 [7] report.md  +  agent_final.yaml  →  python -m forgeai chat <run>
 ```
 
+## Results of the two demo runs
+
+Both runs are committed in full under `runs/`. Open `report.md` in each folder for the complete, honest report.
+
+| | Spares procurement (`runs/spares-20261126-205824`) | HR policy (`runs/hr-20261126-201052`) |
+|---|---|---|
+| Documents | catalogue CSV (33 parts) + 2 supplier terms PDFs | 3 policy PDFs |
+| Tools attached | `csv_lookup`, `calculator` | none (no weather, no calculator) |
+| Gaps flagged by the guard | none | salary slip breakdown, tax deductions (refused by the agent) |
+| Eval cases (dev / held-out) | 22 (16 / 6) | 24 (17 / 7) |
+| Held-out pass rate, baseline → final | 67% → **83%** (5/6) | 71% → **86%** (6/7) |
+| Dev pass rate, final | 100% | 82% |
+| Judge self-test on canaries | 92% | 100% |
+
+**How to read these numbers.** The held-out cases were never shown to the optimizer, so they are the numbers to trust. They are also small (6 and 7 cases), and each report prints a 95% interval of roughly 45-97%. Dev at 100% on spares partly reflects the optimizer fitting the cases it was allowed to see.
+
+**What still fails, and why:**
+- **Spares, R03.** A generated "must refuse" question asks for a list of auxiliary-engine parts, and the catalogue can partly answer it. This is a flaw in the eval generator, not the agent.
+- **HR, G01 and G04.** Two informal questions ("that annual COI form") were refused although the policy covered them.
+- **HR, M01 and M03.** Two multi-document answers missed a detail. One of those required facts was not needed by the question.
+
+**What went wrong during the runs, and how it was handled:**
+- **The first judge failed correct answers.** It demanded facts the question already stated, treated pasted table rows as facts and did not match `500.00` with `500`. It was fixed, and both runs were re-judged from their saved answers (`python -m forgeai rescore <run>`). The originals are kept as `*.original` files.
+- **The free-tier daily token quota ran out mid-run.** Two HR iterations were affected, and those versions are marked discarded instead of being scored as failures. New runs now stop cleanly on quota errors and resume from cache. Details are in `KNOWN_ISSUES.md`.
+
 ## Quick start
 
 ```bash
@@ -34,7 +59,7 @@ python -m venv .venv
 .venv\Scripts\activate            # Windows  (source .venv/bin/activate on Mac/Linux)
 pip install -r requirements.txt
 copy .env.example .env            # then add your Groq key, or set FORGE_BACKEND=ollama
-pytest -q                         # 38 tests, no model calls needed
+pytest -q                         # 50 tests, no model calls needed
 ```
 
 Run the factory on a demo, unattended:
@@ -51,6 +76,12 @@ python -m forgeai run --brief "I need an assistant that..." --docs path/to/folde
 ```
 
 Useful flags: `--approve` pauses after the guard so the requester can edit `requirements.json` (human checkpoint). `--budget-tokens 300000` stops optimizing once that many tokens are spent. `-v` prints every eval case.
+
+Re-judge a finished run's saved answers with the current judge (no agent calls):
+
+```bash
+python -m forgeai rescore runs/spares-20261126-205824
+```
 
 Chat with the agent a run produced:
 

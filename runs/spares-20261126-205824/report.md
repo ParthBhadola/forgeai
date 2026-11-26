@@ -1,6 +1,6 @@
 # ForgeAI report: Procurement Assistant
 
-Generated 2026-11-26 21:35. Backend `groq`, agent model `openai/gpt-oss-20b`, factory model `openai/gpt-oss-120b`, judge model `qwen/qwen3.8-27b`.
+Generated 2026-11-26 21:40. Backend `groq`, agent model `openai/gpt-oss-20b`, factory model `openai/gpt-oss-120b`, judge model `qwen/qwen3.8-27b`.
 
 ## Summary
 
@@ -9,7 +9,7 @@ Generated 2026-11-26 21:35. Backend `groq`, agent model `openai/gpt-oss-20b`, fa
 - **Held-out pass rate:** 83% (5/6), 95% interval 44%-97%. The held-out cases were never shown to the optimizer, so this is the number to trust.
 - **Gaps flagged before generation:** none
 - **Loop stopped because:** no untried fixes left for the remaining failures
-- **Cost:** 249 model calls (79 served from cache), 324,747 tokens, 22.9 min wall time. By model: `openai/gpt-oss-120b` 27,569, `qwen/qwen3.8-27b` 81,781, `openai/gpt-oss-20b` 215,397
+- **Cost:** 227 model calls (21 served from cache), 315,805 tokens, 22.7 min wall time. By model: `openai/gpt-oss-120b` 27,569, `qwen/qwen3.8-27b` 72,839, `openai/gpt-oss-20b` 215,397
 
 > **Note:** This report was re-judged after the run with a corrected judge (see KNOWN_ISSUES.md: facts already in the question, pasted table rows, 500.00 vs 500, a 2-of-3 rounding bug). The agent's answers are unchanged. The original report and results are kept as *.original files.
 

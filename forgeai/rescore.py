@@ -59,12 +59,8 @@ def rescore_run(run_dir: str | Path, progress=print) -> Path:
     old_cards = {s["version"]: s for s in _load_original(run_dir / "scorecard.json")}
     final_version = AgentDefinition.model_validate(read_yaml(run_dir / "agent_final.yaml")).version
 
-    USAGE.tokens_by_model = {}
     usage_file = run_dir / "usage.json"
-    if usage_file.exists():  # report the original run's cost, not the rescore's
-        for k, v in read_json(usage_file).items():
-            if hasattr(USAGE, k):
-                setattr(USAGE, k, v)
+    original_usage = read_json(usage_file) if usage_file.exists() else {}
 
     versions = sorted(int(p.stem.split("_v")[1]) for p in run_dir.glob("agent_v*.yaml"))
     judge = None
@@ -158,6 +154,11 @@ def rescore_run(run_dir: str | Path, progress=print) -> Path:
     _keep_original(run_dir / "judge_selftest.json")
     write_json(run_dir / "judge_selftest.json", selftest)
 
+    # The report states what the RUN cost, not this re-judging pass.
+    USAGE.tokens_by_model = {}
+    for k, v in original_usage.items():
+        if hasattr(USAGE, k):
+            setattr(USAGE, k, v)
     final = AgentDefinition.model_validate(read_yaml(run_dir / "agent_final.yaml"))
     report = build_report(
         brief=brief_info["brief"], docs_dir=brief_info["docs_dir"], req=req, final=final,

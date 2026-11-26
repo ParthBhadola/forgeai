@@ -1,6 +1,6 @@
 # ForgeAI report: HR Policy Assistant
 
-Generated 2026-11-26 21:36. Backend `groq`, agent model `openai/gpt-oss-20b`, factory model `openai/gpt-oss-120b`, judge model `qwen/qwen3.8-27b`.
+Generated 2026-11-26 21:40. Backend `groq`, agent model `openai/gpt-oss-20b`, factory model `openai/gpt-oss-120b`, judge model `qwen/qwen3.8-27b`.
 
 ## Summary
 
@@ -8,8 +8,8 @@ Generated 2026-11-26 21:36. Backend `groq`, agent model `openai/gpt-oss-20b`, fa
 - **Dev pass rate:** 82% (14/17)
 - **Held-out pass rate:** 86% (6/7), 95% interval 49%-97%. The held-out cases were never shown to the optimizer, so this is the number to trust.
 - **Gaps flagged before generation:** salary slip breakdown, tax deductions
-- **Loop stopped because:** two iterations in a row without improvement. Re-judged later: v2, v3 hit the provider's daily token quota mid-evaluation, so those cases were not scored and the version was discarded
-- **Cost:** 207 model calls (60 served from cache), 369,060 tokens, 29.0 min wall time. By model: `qwen/qwen3.8-27b` 8,984
+- **Loop stopped because:** two iterations in a row without improvement. Re-judged later: v2, v3 hit the provider's daily token quota mid-evaluation, so those cases were not scored and the version was discarded. Re-judged later: v2, v3 hit the provider's daily token quota mid-evaluation, so those cases were not scored and the version was discarded
+- **Cost:** 183 model calls (8 served from cache), 360,076 tokens, 27.8 min wall time. By model: not recorded for this run
 
 > **Note:** This report was re-judged after the run with a corrected judge (see KNOWN_ISSUES.md: facts already in the question, pasted table rows, 500.00 vs 500, a 2-of-3 rounding bug). The agent's answers are unchanged. The original report and results are kept as *.original files.
 
@@ -111,11 +111,11 @@ Held-out is measured only for the baseline and kept versions. A candidate is sto
   Targeted G01, G04. Dev 76% -> 82%: **kept**.
 - **Iteration 1, retrieval_miss** (raise_top_k): retrieval.top_k 5 -> 8  
   Targeted M04. Dev 76% -> 82%: **kept**.
-- **Iteration 2, over_refusal** (answer_when_context_rule): added rule: If the excerpts contain the facts the user asks for, answer with them; refuse only when the excerpts do not cover the question or it is on the refuse list. [candidate discarded: provider quota ran out during its evaluation]  
+- **Iteration 2, over_refusal** (answer_when_context_rule): added rule: If the excerpts contain the facts the user asks for, answer with them; refuse only when the excerpts do not cover the question or it is on the refuse list. [candidate discarded: provider quota ran out during its evaluation] [candidate discarded: provider quota ran out during its evaluation]  
   Targeted G01, G04. Dev 82% -> not scored: **reverted**.
-- **Iteration 2, prompt_defect** (critic_patch): added rule (written by critic): When comparing two processes, explicitly state the specific threshold or trigger condition for each before describing the consequences. [candidate discarded: provider quota ran out during its evaluation]  
+- **Iteration 2, prompt_defect** (critic_patch): added rule (written by critic): When comparing two processes, explicitly state the specific threshold or trigger condition for each before describing the consequences. [candidate discarded: provider quota ran out during its evaluation] [candidate discarded: provider quota ran out during its evaluation]  
   Targeted M01. Dev 82% -> not scored: **reverted**.
-- **Iteration 3, prompt_defect** (critic_patch): added rule (written by critic): When comparing two processes, explicitly list the specific procedural steps, documentation requirements, and thresholds for each to ensure no intermediate details are omitted. [candidate discarded: provider quota ran out during its evaluation]  
+- **Iteration 3, prompt_defect** (critic_patch): added rule (written by critic): When comparing two processes, explicitly list the specific procedural steps, documentation requirements, and thresholds for each to ensure no intermediate details are omitted. [candidate discarded: provider quota ran out during its evaluation] [candidate discarded: provider quota ran out during its evaluation]  
   Targeted M01. Dev 82% -> not scored: **reverted**.
 
 ## What still fails and why
