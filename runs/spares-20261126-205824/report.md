@@ -1,6 +1,6 @@
 # ForgeAI report: Procurement Assistant
 
-Generated 2026-11-26 21:40. Backend `groq`, agent model `openai/gpt-oss-20b`, factory model `openai/gpt-oss-120b`, judge model `qwen/qwen3.8-27b`.
+Generated 2026-11-26 21:49. Backend `groq`, agent model `openai/gpt-oss-20b`, factory model `openai/gpt-oss-120b`, judge model `qwen/qwen3.8-27b`.
 
 ## Summary
 

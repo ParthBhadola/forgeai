@@ -55,7 +55,7 @@ def rescore_run(run_dir: str | Path, progress=print) -> Path:
     n_dev = sum(c.split == "dev" for c in cases)
     decisions = [ToolDecision.model_validate(d) for d in read_json(run_dir / "tool_decisions.json")]
     stats = read_json(run_dir / "eval_stats.json")
-    iters = read_json(run_dir / "iterations.json")
+    iters = _load_original(run_dir / "iterations.json")  # never stack notes on a re-judged log
     old_cards = {s["version"]: s for s in _load_original(run_dir / "scorecard.json")}
     final_version = AgentDefinition.model_validate(read_yaml(run_dir / "agent_final.yaml")).version
 

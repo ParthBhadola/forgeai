@@ -169,6 +169,9 @@ def test_rescore_rejudges_saved_answers(world):
     res[-1]["trace"]["error"] = "RateLimitError: 429 tokens per day (TPD)"
     (run_dir / "results_v0.json").write_text(json.dumps(res))
     assert cli.main(["rescore", str(run_dir)]) == 0
+    assert cli.main(["rescore", str(run_dir)]) == 0  # idempotent: a second pass changes nothing
+    log = json.loads((run_dir / "iterations.json").read_text())
+    assert log["stop_reason"].count("Re-judged later") == 1
     report = (run_dir / "report.md").read_text()
     assert "re-judged" in report and (run_dir / "report.original.md").exists()
     assert "discarded" in report
